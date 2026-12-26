@@ -1,0 +1,11 @@
+node_modules/
+target/
+build/
+dist/
+*.class
+*.log
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
