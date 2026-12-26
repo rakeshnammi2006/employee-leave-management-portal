@@ -16,3 +16,9 @@ A full-stack application for managing employee leave requests.
 
 \- Admin Dashboard
 
+
+
+\## project status
+
+currently under development.
+
