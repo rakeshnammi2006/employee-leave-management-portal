@@ -21,3 +21,9 @@ A full-stack application for managing employee leave requests.
 \##rakeshnammi
 #jai ntr
 
+
+
+\##email feature added
+
+
+
